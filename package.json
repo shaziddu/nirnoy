@@ -26,7 +26,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@babel/cli": "^7.16.0",
+    "@babel/cli": "^8.1.4",
     "@babel/core": "^7.16.0",
     "@babel/preset-env": "^7.16.4",
     "@popperjs/core": "^2.6.0",
